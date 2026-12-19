@@ -1,6 +1,8 @@
-Built-in Functions -Binary Conversion Using Built-in Functions in Python
+# Built-in Functions -Binary Conversion Using Built-in Functions in Python
 
 🎯 Aim
+
+
 To write a Python program to convert the number 16 into its binary representation using built-in Python functions.
 
 🧠 Algorithm
@@ -24,10 +26,12 @@ Result
 Thus, the Python program to convert the number 16 into its binary representation using the built-in bin() function was executed successfully and the output was verified.
 
 
-Functions in Python: Modulo Calculator
+# Functions in Python: Modulo Calculator
 
 
 🎯 Aim
+
+
 To write a Python program that defines a function which accepts two values and returns their modulo using the % operator.
 
 🧠 Algorithm
