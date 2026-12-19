@@ -1,40 +1,40 @@
 # Built-in Functions -Binary Conversion Using Built-in Functions in Python
 
-# 🎯 Aim
+## 🎯 Aim
 
 
 To write a Python program to convert the number 16 into its binary representation using built-in Python functions.
 
-# 🧠 Algorithm
+## 🧠 Algorithm
 ~~~
 Assign the value 16 to a variable a.
 Use the built-in bin() function to convert the number to binary.
 Print the result .
 ~~~
-# 🧾 Program
+## 🧾 Program
 ~~~
 a = 16
 b = bin(a)
 print("Binary representation:", b)
 ~~~
 
-# Output
+## Output
 
 <img width="357" height="55" alt="image" src="https://github.com/user-attachments/assets/d542cacb-865e-48e9-9989-a656a9c4d84c" />
 
-# Result
+## Result
 Thus, the Python program to convert the number 16 into its binary representation using the built-in bin() function was executed successfully and the output was verified.
 
 
 # Functions in Python: Modulo Calculator
 
 
-# 🎯 Aim
+## 🎯 Aim
 
 
 To write a Python program that defines a function which accepts two values and returns their modulo using the % operator.
 
-# 🧠 Algorithm
+## 🧠 Algorithm
 ~~~
 Define a function called result that takes two arguments a and b.
 Inside the function, compute the modulo using a % b.
@@ -42,7 +42,7 @@ Print the result of the modulo operation.
 Get two integer inputs from the user.
 Call the result function with the user-provided values.
 ~~~
-# 🧾 Program
+## 🧾 Program
 ~~~
 def result(a, b):
     print("Modulo:", a % b)
@@ -53,12 +53,12 @@ b = int(input("Enter second number: "))
 result(a, b)
 ~~~
 
-# Output
+## Output
 
 <img width="308" height="110" alt="image" src="https://github.com/user-attachments/assets/6866bdf5-68bd-4dd7-8ea9-b93c25afaaaa" />
 
 
-# Result
+## Result
 Thus, the Python program to define a function that accepts two values and returns their modulo using the % operator was executed successfully and the output was verified.
 
 # Lambda Function in Python: Addition of Two Numbers
@@ -146,5 +146,48 @@ for i in range(rows):
 ## Result
 
 Thus, the Python program to generate Pascal’s Triangle using numbers for the given number of rows was executed successfully and the output was verified.
+
+## Loops in Python: Palindrome Number Checker
+
+## 🎯 Aim
+To write a Python program that checks whether a given number is a **palindrome** using loops.
+
+## 🧠 Algorithm
+1. Get input from the user and assign it to a variable `num`.
+2. Assign the value of `num` to a temporary variable `temp`.
+3. Initialize a variable `rev` to 0 (used to store the reversed number).
+4. Use a `while` loop to reverse the digits:
+   - While `temp > 0`:
+     - `rev = (10 * rev) + temp % 10`
+     - `temp = temp // 10`
+5. After the loop, compare `rev` with `num`:
+   - If equal, print that the number is a palindrome.
+   - Else, print that it is not a palindrome.
+
+## 🧾 Program
+~~~
+num = int(input("Enter a number: "))
+
+temp = num
+rev = 0
+
+while temp > 0:
+    rev = (10 * rev) + (temp % 10)
+    temp = temp // 10
+
+if rev == num:
+    print("Palindrome")
+else:
+    print("Not Palindrome")
+
+~~~
+## Output
+
+<img width="238" height="60" alt="image" src="https://github.com/user-attachments/assets/572aab80-7d7d-4c51-854d-11119566c72f" />
+
+
+## Result
+
+Thus, the Python program to check whether a given number is a palindrome using loops was executed successfully and the output was verified.
 
 
